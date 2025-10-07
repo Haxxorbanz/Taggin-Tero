@@ -1,0 +1,5 @@
+{
+  "name": "React Patintero Game",
+  "description": "A simple, playable web-based version of the classic Filipino game 'Patintero', built with React and TypeScript.",
+  "requestFramePermissions": []
+}
